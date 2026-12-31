@@ -1,0 +1,47 @@
+[
+  {
+    "naam": "Toetsen",
+    "uitleg": "Druk de spatiebalk eens aan de zijkant in. Ook dan zakt het midden mee. Onder de lange toets zit een beugeltje dat de druk verdeelt. Zo kun je met beide duimen een spatie typen.",
+    "y": 43,
+    "x": 463,
+    "verschuiving": 122,
+    "techniek": "Het bovenframe houdt elke toets op zijn plek. Aan de onderkant van de toets zit een kunststof pennetje. Het schuift door een opening in het frame en drukt precies op de rubberen koepel eronder.",
+    "praktijk": "De spatiebalk werkt in het midden, maar hapert links. Trek de USB-stekker los. Druk links en rechts even zacht. Kantelt de toets? Dan kan de beugel loszitten. Trek de toets er niet zomaar af."
+  },
+  {
+    "naam": "Rubbermat",
+    "uitleg": "Onder elke toets zit een hol bolletje van soepel rubber. Druk je de toets in, dan klapt dat bolletje in. Laat je los, dan veert het terug en duwt het de toets weer omhoog.",
+    "y": 114,
+    "x": 225,
+    "verschuiving": 56,
+    "techniek": "Voel hoe de weerstand verandert als je heel langzaam een toets indrukt. Eerst biedt de koepel weerstand. Zodra de wand knikt, zakt je vinger verder en drukt de koepel de folies tegen elkaar.",
+    "praktijk": "De E blijft laag staan en je krijgt een hele rij e’s. Koppel het toetsenbord los. Vergelijk hoe snel de E en de R terugveren. Komt de E traag omhoog? Vuil in de geleiding of een beschadigde koepel kan de oorzaak zijn."
+  },
+  {
+    "naam": "Contactfolie",
+    "uitleg": "Kijk naar de zilveren lijntjes. Ze lopen van de ronde contactpunten naar de aansluiting op de printplaat. Druk je een toets in, dan raken twee contactpunten elkaar en kan er stroom lopen.",
+    "y": 179,
+    "x": 471,
+    "verschuiving": -4,
+    "techniek": "Tussen de twee folies met geleidende banen zit een derde folie. Bij elke toets zit daarin een gaatje. Alleen op die plek kan de bovenste folie doorbuigen en de onderste raken.",
+    "praktijk": "Een groep toetsen werkt niet meer. Typ in Kladblok alle letters per rij en noteer welke ontbreken. Test ook op een andere pc. Vallen dezelfde toetsen uit? Ze kunnen een beschadigde baan op de folie delen."
+  },
+  {
+    "naam": "Printplaat",
+    "uitleg": "De chip op dit printplaatje is de controller. Hij controleert steeds welke toetsen je indrukt of loslaat. Via de USB-kabel geeft hij die informatie door aan de computer.",
+    "y": 239,
+    "x": 241,
+    "verschuiving": -59,
+    "techniek": "De banen vormen een rooster van rijen en kolommen. De chip zet per rij een signaal op de baan en leest de kolommen uit. Komt het signaal van rij 2 terug op kolom 3? Dan weet de chip welk kruispunt actief is.",
+    "praktijk": "Je drukt op de Y en krijgt een Z. Controleer eerst de toetsenbordindeling. Wissel in Windows met de Windows-toets en de spatiebalk van indeling als er meerdere zijn. Test de Y opnieuw in Kladblok."
+  },
+  {
+    "naam": "Bodemplaat",
+    "uitleg": "De bodemplaat ondersteunt de folies als je typt. Draai het toetsenbord om. Zie je de rubberen voetjes? Die geven grip. Met de uitklapbare pootjes verander je de hoek van het toetsenbord.",
+    "y": 301,
+    "x": 457,
+    "verschuiving": -116,
+    "techniek": "De ribben maken de dunne kunststof bodem stijver. De ronde busjes zijn bedoeld voor schroeven. Daarmee klem je de lagen op hun plek, zodat de contactpunten recht onder de toetsen blijven liggen.",
+    "praktijk": "Het toetsenbord wiebelt na montage. Leg het op een vlakke tafel en klap beide pootjes in. Druk zacht op elke hoek. Controleer of alle voetjes aanwezig zijn en of de naad van de behuizing overal sluit."
+  }
+]
