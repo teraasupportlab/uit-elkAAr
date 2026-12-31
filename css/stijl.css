@@ -22,3 +22,9 @@ header a:hover{color:#ffae40}
 .reading article{padding:12px 16px}.reading h2{margin:4px 0 8px}
 #tabs:not([hidden]){display:flex;gap:4px;margin-bottom:10px}#tabs button{flex:1;padding:0 4px;font-size:14px;height:32px}
 .reading p{font-size:16px;line-height:20px;hyphens:auto}
+
+#zoom{position:absolute;left:20px;top:15px;z-index:2}
+#detail{position:absolute;inset:0;width:100%;height:100%;background:radial-gradient(#35596c,#101d28);border:none;z-index:3;color:white}
+#detail img{width:93%;height:80%;object-fit:contain;filter:drop-shadow(0 10px 8px #0007)}
+#detail span{display:block;color:#ffae40;padding:7px}
+.part image{filter:drop-shadow(0 4px 3px #0007)}
