@@ -1,0 +1,47 @@
+[
+  {
+    "naam": "Bovenkap",
+    "uitleg": "Als je links klikt, buigt de knop een stukje mee. Een nokje aan de binnenkant drukt op de kleine schakelaar op de printplaat. Het veertje in die schakelaar zorgt voor de klik die je voelt.",
+    "y": 65,
+    "x": 483,
+    "verschuiving": 102,
+    "techniek": "Bij het indrukken raakt een metalen contact een tweede contact. De spanning op een ingang van de chip verandert. Laat je los, dan veert het contact terug. Zo kan de computer ook zien hoelang je een knop vasthoudt.",
+    "praktijk": "Een bestand valt tijdens het slepen telkens weg. Teken in Paint een lange lijn met de linkerknop ingedrukt. Zie je gaten? Herhaal de test met een andere muis. Alleen gaten bij deze muis wijzen op een probleem met de knop of schakelaar."
+  },
+  {
+    "naam": "Scrollwiel",
+    "uitleg": "De as van het wiel draait in een encoder. Dat is een onderdeel dat een draai omzet in elektrische signalen. Druk je het wiel omlaag, dan bedien je een aparte schakelaar voor de middelste muisknop.",
+    "y": 151,
+    "x": 265,
+    "verschuiving": 1,
+    "techniek": "De encoder van deze muis heeft twee contacten, A en B. Bij vooruit draaien verandert A eerst en daarna B. Draai je terug, dan komt B eerst. De chip leest die volgorde en telt de stapjes.",
+    "praktijk": "Je scrolt rustig omlaag, maar de pagina springt soms omhoog. Test het wiel in een ander programma en op een tweede pc. Gaat het daar ook mis? Vuil of slijtage in de encoder kan de volgorde van de signalen verstoren."
+  },
+  {
+    "naam": "Printplaat",
+    "uitleg": "De dunne koperen banen verbinden de schakelaars, de sensor en de besturingschip. Via de USB-kabel krijgt de printplaat stroom. Dezelfde kabel brengt de meetgegevens naar de computer.",
+    "y": 188,
+    "x": 476,
+    "verschuiving": -14,
+    "techniek": "Schuif je de muis schuin terwijl je klikt? De chip meldt tegelijk welke knoppen je indrukt en hoeveel de muis horizontaal en verticaal bewoog. Zo’n USB-bericht heet een HID-rapport. De pc verwerkt het tot een sleepbeweging.",
+    "praktijk": "De aanwijzer staat stil en ook klikken lukt niet. Test een andere USB-poort. Sluit daarna een werkende muis aan op de eerste poort. Werkt die wel? Controleer de kabel en stekker van de eerste muis voordat je de printplaat verdenkt."
+  },
+  {
+    "naam": "Lens",
+    "uitleg": "Een led verlicht een klein stukje van je bureau. De lens bundelt het teruggekaatste licht en vormt een scherp beeld op de sensor. Zelfs op een glad lijkend bureau ziet die kleine verschillen tussen lichte en donkere plekjes.",
+    "y": 248,
+    "x": 316,
+    "verschuiving": -54,
+    "techniek": "Beweeg de muis naar rechts. In de beelden van de sensor schuift het patroon op je bureau naar links. De sensor vergelijkt opeenvolgende beelden en berekent daaruit hoe ver de muis naar rechts bewoog.",
+    "praktijk": "De aanwijzer hapert op een glazen tafel, maar klikken werkt nog. Probeer een mat vel papier. Beweegt de aanwijzer nu soepel? Dan bood het glas deze sensor waarschijnlijk te weinig herkenbare details."
+  },
+  {
+    "naam": "Bodemplaat",
+    "uitleg": "De bodemplaat houdt de printplaat en de lens op hun plek. Onder de muis zitten gladde voetjes. Die laten de muis soepel glijden en helpen om de afstand tussen lens en bureau gelijk te houden.",
+    "y": 302,
+    "x": 502,
+    "verschuiving": -84,
+    "techniek": "Til de muis tijdens het bewegen langzaam op. Op een bepaald moment stopt de aanwijzer. De sensor kan het patroon op je bureau dan niet meer goed volgen. Die grens heet de lift-off distance.",
+    "praktijk": "Na montage wiebelt de muis en hapert de aanwijzer. Haal de USB-stekker los. Zet de muis op een vlakke tafel en druk zacht op elke hoek. Controleer of een voetje ontbreekt, dubbel zit of aan één kant loslaat."
+  }
+]
