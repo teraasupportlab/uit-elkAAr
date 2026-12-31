@@ -1,0 +1,47 @@
+[
+  {
+    "naam": "Deksel",
+    "uitleg": "Het metalen deksel beschermt de draaiende schijf tegen stof en aanraking. Een stofje kan al groter zijn dan de ruimte tussen de leeskop en de schijf. Maak een echte harde schijf daarom nooit zelf open.",
+    "y": 51,
+    "x": 452,
+    "verschuiving": 114,
+    "techniek": "Bij dit model kan de luchtdruk binnen en buiten gelijk worden via een kleine opening met een filter. Het filter houdt stof tegen. Plak de opening dus niet af. Sommige andere modellen zijn gevuld met helium en helemaal afgesloten.",
+    "praktijk": "Een klant brengt een gevallen harde schijf met een deuk in het deksel. Sluit hem niet aan. Noteer de schade en vraag of er een back-up is. Laat een specialist beoordelen of de gegevens nog te redden zijn."
+  },
+  {
+    "naam": "Koparm",
+    "uitleg": "Aan het uiteinde van de arm zit een kleine lees- en schrijfkop. De arm draait om een vast punt. Zo bereikt de kop de binnenste én de buitenste sporen van de draaiende schijf.",
+    "y": 101,
+    "x": 232,
+    "verschuiving": 69,
+    "techniek": "Zie je de koperen spoel? Die zit tussen magneten. De elektronica verandert de stroom door de spoel om de arm te bewegen. De kop leest speciale markeringen om precies boven het juiste spoor te blijven.",
+    "praktijk": "De schijf tikt ineens hard en blijft dat herhalen. De pc ziet de schijf niet meer. Zet de pc uit en probeer niet steeds opnieuw te starten. Meld het geluid en de ontbrekende schijf aan je begeleider."
+  },
+  {
+    "naam": "Schijfplaat",
+    "uitleg": "De glanzende schijf heet ook wel een platter. Onder het gladde oppervlak zit een magnetische laag. Daarop blijven de gegevens bewaard, ook als je de computer uitzet.",
+    "y": 151,
+    "x": 463,
+    "verschuiving": 24,
+    "techniek": "De schrijfkop verandert de magnetische richting van piepkleine gebieden. De leeskop meet het patroon. De elektronica zet dat om in gegevens. De informatie ligt in cirkelvormige sporen, verdeeld in sectoren.",
+    "praktijk": "Bij het openen van een foto krijg je een leesfout. Eén fout bewijst nog geen schade aan de schijfplaat. Noteer de foutmelding en controleer of er een back-up is. Formatteer de schijf niet."
+  },
+  {
+    "naam": "Spindelmotor",
+    "uitleg": "De motor zit in de metalen bodem. Hij draait de schijfplaat rond. De arm kiest het spoor en de motor draait de juiste sector onder de kop. Pas dan kan de kop die gegevens lezen.",
+    "y": 229,
+    "x": 283,
+    "verschuiving": -49,
+    "techniek": "Deze motor draait 7.200 keer per minuut. Deel dat door 60 en je krijgt 120 rondjes per seconde. Eén rondje duurt dus ongeveer 8,3 milliseconden. Zelfs met de kop op het juiste spoor moet je soms even wachten.",
+    "praktijk": "Na het aanzetten hoor je een schurend geluid uit de harde schijf. Schakel de pc direct uit. Probeer niet of de schijf na nog een start wel draait. Noteer het geluid en bespreek de vervolgstap met je begeleider."
+  },
+  {
+    "naam": "Printplaat",
+    "uitleg": "Kijk naar de twee aansluitingen. De brede SATA-stekker levert stroom. Via de smalle aansluiting wisselt de schijf gegevens uit met het moederbord. De printplaat stuurt de motor en de koparm aan.",
+    "y": 294,
+    "x": 468,
+    "verschuiving": -109,
+    "techniek": "De computer vraagt een blok gegevens op. De controller bepaalt waar dat blok staat en stuurt de kop ernaartoe. Hij controleert de gelezen gegevens op fouten en geeft ze via SATA door aan de computer.",
+    "praktijk": "Na het inbouwen ziet de pc de schijf niet. Zet de pc uit en haal de stekker uit het stopcontact. Controleer of de stroomkabel én de datakabel goed vastzitten. Let op de L-vorm van de stekkers. Forceer niets."
+  }
+]
